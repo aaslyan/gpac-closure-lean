@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GPACClosure.sol_exists_unique",
+    "GPACClosure.isGPAC_const",
+    "GPACClosure.isGPAC_varX",
+    "GPACClosure.isGPAC_exp",
+    "GPACClosure.isGPAC_sin",
+    "GPACClosure.isGPAC_cos",
+    "GPACClosure.isGPAC_geom",
+    "GPACClosure.isGPAC_add",
+    "GPACClosure.isGPAC_sub",
+    "GPACClosure.isGPAC_mul",
+    "GPACClosure.isGPAC_integ",
+    "GPACClosure.isGPAC_deriv",
+    "GPACClosure.isGPAC_inv",
+    "GPACClosure.isGPAC_compZero",
+    "GPACClosure.isGPAC_invFun",
+    "GPACClosure.isGPAC_impFun",
+    "GPACClosure.linear_factorial_bound",
+    "GPACClosure.geom_not_linear_gpac"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
